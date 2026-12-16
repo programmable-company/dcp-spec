@@ -4,13 +4,13 @@
 
 ## Current phase
 
-Programmable Company is presently maintained by Karli Juhkam, operating under Created At OÜ (Estonian registry code to be noted once specification work begins). During this phase, the maintainer holds editorial control over the specification and this repository.
+Programmable Company is presently maintained by Karli Juhkam. During this phase, the maintainer holds editorial control over the specification and this repository.
 
 This arrangement is explicitly transitional. It exists because the specification requires an initial coherent shape before distributed stewardship is productive, and because legal incorporation of the eventual steward is itself a multi-step process.
 
 ## Future phase
 
-Long-term stewardship of Programmable Company will be vested in an independent Estonian Sihtasutus (foundation), to be formed in 2027. The foundation will hold the specification, the reference artifacts, and the project's public-facing identity, and will be responsible for governance of the specification thereafter.
+Long-term stewardship of Programmable Company will be vested in an independent Estonian Sihtasutus (foundation), to be formed at a later date. The foundation will hold the specification, the reference artifacts, and the project's public-facing identity, and will be responsible for governance of the specification thereafter.
 
 The foundation will be structured to be independent of any commercial implementation from day one. Its board composition, sponsorship terms, and decision-making procedures will be defined in the foundation's founding documents and published at the time of its formation.
 

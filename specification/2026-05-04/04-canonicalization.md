@@ -57,7 +57,7 @@ Given an event written by a producer for human review:
   "timestamp": "2026-05-04T09:30:00Z",
   "actor": "kid:ee:smart-id:PNOEE-12345678901#1",
   "payload": {
-    "name": "Created At OÜ",
+    "name": "Näidis OÜ",
     "legalForm": "OÜ",
     "jurisdiction": "EE"
   }
@@ -67,7 +67,7 @@ Given an event written by a producer for human review:
 The JCS-canonicalized bytes are (single line, no whitespace, keys sorted at every level):
 
 ```
-{"actor":"kid:ee:smart-id:PNOEE-12345678901#1","id":"01HXKZS3F4XK6Q2C7H5PA3RZ7M","payload":{"jurisdiction":"EE","legalForm":"OÜ","name":"Created At OÜ"},"timestamp":"2026-05-04T09:30:00Z","type":"core.lifecycle.formed"}
+{"actor":"kid:ee:smart-id:PNOEE-12345678901#1","id":"01HXKZS3F4XK6Q2C7H5PA3RZ7M","payload":{"jurisdiction":"EE","legalForm":"OÜ","name":"Näidis OÜ"},"timestamp":"2026-05-04T09:30:00Z","type":"core.lifecycle.formed"}
 ```
 
 The SHA-256 digest of those bytes is the value carried in any `Reference` to this event. The bytes signed by the JWS sidecar are these same bytes.

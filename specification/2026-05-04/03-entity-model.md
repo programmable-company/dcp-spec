@@ -91,7 +91,7 @@ An `Event` is an entry in the entity's append-only log. Events are the **canonic
   "timestamp": "2026-05-04T09:30:00Z",
   "actor": "kid:ee:smart-id:PNOEE-12345678901#1",
   "payload": {
-    "name": "Created At OÜ",
+    "name": "Näidis OÜ",
     "legalForm": "OÜ",
     "jurisdiction": "EE"
   },
@@ -156,7 +156,7 @@ The `Entity` is the projection of the company at HEAD. Its definition lives in [
   "profile": "estonia",
   "legalForm": "OÜ",
   "jurisdiction": "EE",
-  "name": "Created At OÜ",
+  "name": "Näidis OÜ",
   "formedAt": "2024-03-15",
   "identifiers": [
     { "type": "ee.registrikood", "value": "14123456", "scope": "EE" }
