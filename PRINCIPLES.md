@@ -26,7 +26,7 @@
 
 12. **Grounded in working infrastructure.** The specification binds to primitives that are already operational or legislated, rather than primitives that would need to be invented first.
 
-13. **Foundation-stewarded future.** Long-term stewardship of Programmable Company will be vested in an independent Estonian Sihtasutus (foundation), to be formed in 2027. The current maintainer has committed not to serve as that foundation's executive director. Foundation governance will be independent from day one.
+13. **Foundation-stewarded future.** Long-term stewardship of Programmable Company will be vested in an independent Estonian Sihtasutus (foundation), to be formed at a later date. The current maintainer has committed not to serve as that foundation's executive director. Foundation governance will be independent from day one.
 
 14. **Commercial implementations welcome and unprivileged.** Products and services built on Programmable Company are expected and encouraged. No commercial implementation — including any operated by the current maintainer or affiliated entities — has or will have a privileged relationship with the specification or its future foundation.
 

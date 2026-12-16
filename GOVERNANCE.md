@@ -10,7 +10,7 @@ This arrangement is explicitly transitional. It exists because the specification
 
 ## Future phase
 
-Long-term stewardship of Programmable Company will be vested in an independent Estonian Sihtasutus (foundation), to be formed in 2027. The foundation will hold the specification, the reference artifacts, and the project's public-facing identity, and will be responsible for governance of the specification thereafter.
+Long-term stewardship of Programmable Company will be vested in an independent Estonian Sihtasutus (foundation), to be formed at a later date. The foundation will hold the specification, the reference artifacts, and the project's public-facing identity, and will be responsible for governance of the specification thereafter.
 
 The foundation will be structured to be independent of any commercial implementation from day one. Its board composition, sponsorship terms, and decision-making procedures will be defined in the foundation's founding documents and published at the time of its formation.
 
