@@ -1,6 +1,6 @@
 # Programmable Company
 
-**Programmable Company** is the open project developing a family of specifications under which companies can be represented, governed, and operated as machine-readable, cryptographically-signed, version-controlled artifacts. The long-term vision — companies as first-class counterparties to the Agentic State, addressable by humans, agents, and government services through the same shared interfaces — is what gives the project its name.
+**Programmable Company** is the open project developing a family of specifications under which companies can be described, governed, and operated as machine-readable, version-controlled artifacts whose statements carry verifiable provenance — from self-declared up to attested by the state. The long-term vision — companies as first-class counterparties to the Agentic State, addressable by humans, agents, and government services through the same shared interfaces — is what gives the project its name.
 
 The project is being drafted Estonia-first, building on existing European digital identity, signing, and registry infrastructure. It is explicitly not Estonia-exclusive; jurisdiction-specific bindings live in profiles, and the core specifications are jurisdiction-neutral.
 
