@@ -71,6 +71,6 @@ Programmable Company is not an attempt to define what a company should be. It is
 
 The next dated draft of the Declarative Company Protocol will reorganize around this vision: a small business-first core, assurance levels on every statement, delegation to agents as a first-class module, and the event log as an optional capability for those who need it. Each change arrives as a SEP under [`seps/`](seps/).
 
-The first reference implementation is a working holding company — Created At OÜ — whose existing knowledge base and agent guardrails are the test case the draft is measured against.
+The draft is being tested against a working company whose existing knowledge base and agent guardrails serve as the first reference implementation.
 
 Substantive community contributions are not yet invited. That will change once the reorganized draft has a coherent shape.

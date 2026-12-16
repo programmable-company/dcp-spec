@@ -5,7 +5,7 @@
 | **SEP number** | 0001 |
 | **Status** | Draft |
 | **Type** | Standards |
-| **Authors** | Karli Juhkam `<karli@createdat.ee>` |
+| **Authors** | Karli Juhkam (`@karlijuhkam`) |
 | **Created** | 2026-12-16 |
 | **Last updated** | 2026-12-16 |
 | **Discussion** | n/a (pre-alpha) |
@@ -195,7 +195,7 @@ Moving identity trust to `attested` reduces the need to embed personal codes in 
 
 ## Reference implementation
 
-Planned: the Created At OÜ knowledge base, with `entity.json` at `self-declared` and registry evidence for its registry code, plus a small verifier that computes effective levels. To be linked once available.
+Planned: a working company's knowledge base, with `entity.json` at `self-declared` and registry evidence for its registry code, plus a small verifier that computes effective levels. To be linked once available.
 
 ## Discussion
 

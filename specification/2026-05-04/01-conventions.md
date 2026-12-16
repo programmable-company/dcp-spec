@@ -47,7 +47,7 @@ The term **agent**, where it appears in this specification, refers to any non-hu
 {
   "$specVersion": "2026-05-04",
   "id": "pc:ee:registrikood:14123456",
-  "name": "Created At OÜ"
+  "name": "Näidis OÜ"
 }
 ```
 

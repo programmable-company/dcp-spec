@@ -4,7 +4,7 @@
 
 ## Current phase
 
-Programmable Company is presently maintained by Karli Juhkam, operating under Created At OÜ (Estonian registry code to be noted once specification work begins). During this phase, the maintainer holds editorial control over the specification and this repository.
+Programmable Company is presently maintained by Karli Juhkam. During this phase, the maintainer holds editorial control over the specification and this repository.
 
 This arrangement is explicitly transitional. It exists because the specification requires an initial coherent shape before distributed stewardship is productive, and because legal incorporation of the eventual steward is itself a multi-step process.
 
